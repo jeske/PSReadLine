@@ -1,9 +1,9 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Library</OutputType>
     <RootNamespace>Microsoft.PowerShell.PSReadLine</RootNamespace>
-    <AssemblyName>Microsoft.PowerShell.PSReadLine</AssemblyName>
+    <AssemblyName>PSReadLine-ANFork</AssemblyName>
     <NoWarn>$(NoWarn);CA1416</NoWarn>
     <AssemblyVersion>3.0.0.0</AssemblyVersion>
     <FileVersion>3.0.0</FileVersion>
@@ -31,3 +31,4 @@
     <None Include="Changes.txt" />
   </ItemGroup>
 </Project>
+
