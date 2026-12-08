@@ -1,7 +1,7 @@
 @{
 RootModule = 'PSReadLine.psm1'
 NestedModules = @("PSReadLine-ANFork.dll")
-ModuleVersion = '3.0.0'
+ModuleVersion = '9.0.0'
 GUID = '5714753b-2afd-4492-a5fd-01d9e2cff8b5'
 Author = 'Microsoft Corporation'
 CompanyName = 'Microsoft Corporation'
@@ -15,4 +15,5 @@ CmdletsToExport = 'Get-PSReadLineKeyHandler','Set-PSReadLineKeyHandler','Remove-
                   'Get-PSReadLineOption','Set-PSReadLineOption'
 HelpInfoURI = 'https://aka.ms/powershell75-help'
 }
+
 
